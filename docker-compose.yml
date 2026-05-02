@@ -1,0 +1,10 @@
+services:
+  github-discord-bot:
+    build: .
+    ports:
+      - "8311:8311"
+    restart: always
+    env_file:
+      - .env
+    environment:
+      PORT: "8311"
