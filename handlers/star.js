@@ -2,17 +2,16 @@ const { WebhookClient, EmbedBuilder } = require("discord.js");
 const { randomColor } = require("../utils/aesthetic");
 const { buildHookUrl } = require("../utils/functional");
 
-module.exports = (payload) => {
+module.exports = function handleStar(payload, webhookUrl, thumbnail) {
+  if (!webhookUrl) return;
   if (!["created", "deleted"].includes(payload.action)) return;
 
   const intent = payload.action === "created" ? "Starred" : "Unstarred";
 
-  const webhook = new WebhookClient({
-    url: buildHookUrl(process.env.WEBHOOK_STAR),
-  });
+  const webhook = new WebhookClient({ url: buildHookUrl(webhookUrl) });
   const embed = new EmbedBuilder()
     .setTitle(`${intent} by ${payload.sender.login}`)
-    .setThumbnail(payload.repository.owner?.avatar_url)
+    .setThumbnail(thumbnail ?? payload.repository.owner?.avatar_url)
     .setURL(payload.sender.html_url)
     .setAuthor({
       name: payload.sender.login,

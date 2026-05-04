@@ -7,3 +7,6 @@ Also I wanted it to look right, plus I can add small functionalities here and th
 
 All you need for this to work is a `https://smee.io/` valid url
 And your various webhook urls from your discord channels if you want to go granular (or just use the same url for it all and it'll go in the same channel, up to you)
+
+Check the config.json.example file to get started with your configuration, it's extremely straight forward.
+

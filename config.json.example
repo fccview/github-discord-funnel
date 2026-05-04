@@ -1,0 +1,29 @@
+{
+  "smeeUrl": "https://smee.io/your-channel-id",
+  "port": 8311,
+  "all_repos": {
+    "thumbnail": "https://example.com/your-logo.png",
+    "star": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+    "issues": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN"
+  },
+  "repos": {
+    "myorg/repo1": {
+      "name": "Repo One",
+      "emoji": ":repoone:",
+      "thumbnail": "https://example.com/repo1-logo.png",
+      "star": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "fork": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "issues": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "pull_request": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "discussion": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "push": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "release": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "release_ping_roles": ["DISCORD_ROLE_ID", "DISCORD_ROLE_ID"],
+      "workflow_run": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN"
+    },
+    "myorg/repo2": {
+      "issues": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN",
+      "pull_request": "DISCORD_WEBHOOK_ID/DISCORD_WEBHOOK_TOKEN"
+    }
+  }
+}
